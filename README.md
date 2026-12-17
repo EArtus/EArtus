@@ -26,7 +26,6 @@ Projetos pessoais e acadêmicos; cada repositório descreve seu objetivo, tecnol
 | [Assistente estudantil com IA](https://github.com/EArtus/ai-study-assistant) | Protótipo local para processamento de textos, PDFs e imagens. |
 | [Gerenciamento de usuários](https://github.com/EArtus/user-management-app) | Protótipo React Native com API e operações de CRUD. |
 | [Coleta seletiva](https://github.com/EArtus/recycling-app) | Protótipo mobile acadêmico com telas para coleta e descarte. |
-| [Algoritmos e estruturas de dados](https://github.com/EArtus/Classificacao-e-Pesquisa-de-Dados) | Exercícios de ordenação, pesquisa e estruturas de dados em Python. |
 
 ## Meu foco
 
