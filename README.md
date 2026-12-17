@@ -21,11 +21,11 @@ Projetos pessoais e acadêmicos; cada repositório descreve seu objetivo, tecnol
 
 | Projeto | Descrição |
 |---|---|
-| [Automação de tarefas](https://github.com/EArtus/Automacao_tarefas) | Automação de cadastro a partir de arquivos CSV com Python. |
+| [Automação de tarefas](https://github.com/EArtus/python-task-automation) | Automação de cadastro a partir de arquivos CSV com Python. |
 | [Gerador de QR Code](https://github.com/EArtus/Gerador-QRcode) | Aplicação web em Python e Streamlit para gerar e baixar códigos QR. |
-| [Assistente estudantil com IA](https://github.com/EArtus/IA_Auxiliar) | Protótipo local para processamento de textos, PDFs e imagens. |
-| [Gerenciamento de usuários](https://github.com/EArtus/User_Manager_App) | Protótipo React Native com API e operações de CRUD. |
-| [Coleta seletiva](https://github.com/EArtus/Projeto_G2_DSII) | Protótipo mobile acadêmico com telas para coleta e descarte. |
+| [Assistente estudantil com IA](https://github.com/EArtus/ai-study-assistant) | Protótipo local para processamento de textos, PDFs e imagens. |
+| [Gerenciamento de usuários](https://github.com/EArtus/user-management-app) | Protótipo React Native com API e operações de CRUD. |
+| [Coleta seletiva](https://github.com/EArtus/recycling-app) | Protótipo mobile acadêmico com telas para coleta e descarte. |
 | [Algoritmos e estruturas de dados](https://github.com/EArtus/Classificacao-e-Pesquisa-de-Dados) | Exercícios de ordenação, pesquisa e estruturas de dados em Python. |
 
 ## Meu foco
